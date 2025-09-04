@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Joseph</string>
+    <string name="greeting">Hello, I am Joseph, your personal health care companion.</string>
+    <string name="what_is_problem">What is the problem?</string>
+</resources>
